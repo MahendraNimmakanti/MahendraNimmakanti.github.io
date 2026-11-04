@@ -33,6 +33,7 @@
           <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
           <li class="nav-item"><a class="nav-link" href="#awards">Awards</a></li>
           <li class="nav-item"><a class="nav-link" href="#conferences">Conferences</a></li>
+          <li class="nav-item"><a class="nav-link" href="#weather">Weather</a></li>
           <li class="nav-item"><a class="nav-link" href="#references">References</a></li>
           <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
         </ul>
@@ -428,8 +429,115 @@
     </div>
   </section>
 
+  <!-- ========== LIVE WEATHER ========== -->
+  <section id="weather" class="section-padding section-alt">
+    <div class="container">
+      <h2 class="section-title fade-in">Live Weather</h2>
+      <p class="section-subtitle fade-in">
+        A small applied-meteorology demo I keep running alongside my research: a live forecast
+        dashboard for my home region, Nellore district, Andhra Pradesh. Conditions below are
+        fetched directly in your browser each time this page loads, so they're always current.
+      </p>
+
+      <div class="row g-4 justify-content-center" id="weatherCards">
+        <div class="col-lg-4 col-md-6 fade-in">
+          <div class="weather-card" data-wx-card data-lat="14.44992" data-lon="79.98697" data-tz="Asia/Kolkata">
+            <i class="fas fa-spinner fa-spin weather-card-icon-i" data-wx-icon aria-hidden="true"></i>
+            <h5 class="weather-card-name">Nellore <span class="weather-card-sub">(District HQ)</span></h5>
+            <p class="weather-card-desc" data-wx-desc>Loading forecast&hellip;</p>
+            <div class="weather-card-stats">
+              <div><span class="wx-label">High</span><span class="wx-value" data-wx-high>&ndash;</span></div>
+              <div><span class="wx-label">Low</span><span class="wx-value" data-wx-low>&ndash;</span></div>
+              <div><span class="wx-label">Rain</span><span class="wx-value" data-wx-rain>&ndash;</span></div>
+              <div><span class="wx-label">Humidity</span><span class="wx-value" data-wx-humidity>&ndash;</span></div>
+              <div><span class="wx-label">Wind</span><span class="wx-value" data-wx-wind>&ndash;</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 fade-in">
+          <div class="weather-card" data-wx-card data-lat="14.83364" data-lon="79.57985" data-tz="Asia/Kolkata">
+            <i class="fas fa-spinner fa-spin weather-card-icon-i" data-wx-icon aria-hidden="true"></i>
+            <h5 class="weather-card-name">Vinjamur</h5>
+            <p class="weather-card-desc" data-wx-desc>Loading forecast&hellip;</p>
+            <div class="weather-card-stats">
+              <div><span class="wx-label">High</span><span class="wx-value" data-wx-high>&ndash;</span></div>
+              <div><span class="wx-label">Low</span><span class="wx-value" data-wx-low>&ndash;</span></div>
+              <div><span class="wx-label">Rain</span><span class="wx-value" data-wx-rain>&ndash;</span></div>
+              <div><span class="wx-label">Humidity</span><span class="wx-value" data-wx-humidity>&ndash;</span></div>
+              <div><span class="wx-label">Wind</span><span class="wx-value" data-wx-wind>&ndash;</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="col-lg-4 col-md-6 fade-in">
+          <div class="weather-card" data-wx-card data-lat="14.78739" data-lon="79.48653" data-tz="Asia/Kolkata">
+            <i class="fas fa-spinner fa-spin weather-card-icon-i" data-wx-icon aria-hidden="true"></i>
+            <h5 class="weather-card-name">Gundemadakala</h5>
+            <p class="weather-card-desc" data-wx-desc>Loading forecast&hellip;</p>
+            <div class="weather-card-stats">
+              <div><span class="wx-label">High</span><span class="wx-value" data-wx-high>&ndash;</span></div>
+              <div><span class="wx-label">Low</span><span class="wx-value" data-wx-low>&ndash;</span></div>
+              <div><span class="wx-label">Rain</span><span class="wx-value" data-wx-rain>&ndash;</span></div>
+              <div><span class="wx-label">Humidity</span><span class="wx-value" data-wx-humidity>&ndash;</span></div>
+              <div><span class="wx-label">Wind</span><span class="wx-value" data-wx-wind>&ndash;</span></div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <p class="weather-updated text-center fade-in" id="weatherUpdated">&nbsp;</p>
+
+      <div class="weather-embed-wrap fade-in">
+        <h5 class="weather-embed-title">Live Wind &amp; Wave Map &mdash; Nellore Coast, Bay of Bengal</h5>
+        <div class="ratio ratio-16x9 weather-embed-frame">
+          <iframe
+            src="https://embed.windy.com/embed2.html?lat=14.45&amp;lon=80.20&amp;zoom=7&amp;level=surface&amp;overlay=wind&amp;menu=&amp;message=true&amp;marker=&amp;calendar=now&amp;pressure=&amp;type=map&amp;location=coordinates&amp;detail=&amp;metricWind=default&amp;metricTemp=default&amp;radarRange=-1"
+            loading="lazy"
+            title="Live wind and wave map for the Nellore coast, via Windy.com">
+          </iframe>
+        </div>
+        <p class="weather-embed-credit">Live map &copy; <a href="https://www.windy.com" target="_blank" rel="noopener">Windy.com</a></p>
+      </div>
+
+      <div class="weather-sources fade-in">
+        <h5>Cross-check with official forecast &amp; model sources</h5>
+        <div class="row g-3">
+          <div class="col-md-3 col-6">
+            <a href="https://mausam.imd.gov.in/" target="_blank" rel="noopener" class="weather-source-link">
+              <i class="fas fa-landmark"></i>
+              <span>IMD<br><small>India Meteorological Dept.</small></span>
+            </a>
+          </div>
+          <div class="col-md-3 col-6">
+            <a href="https://www.windy.com/-Waves-waves?waves,14.45,80.20,7" target="_blank" rel="noopener" class="weather-source-link">
+              <i class="fas fa-water"></i>
+              <span>Windy<br><small>Wind &amp; wave detail</small></span>
+            </a>
+          </div>
+          <div class="col-md-3 col-6">
+            <a href="https://www.tropicaltidbits.com/analysis/ocean/" target="_blank" rel="noopener" class="weather-source-link">
+              <i class="fas fa-hurricane"></i>
+              <span>Tropical Tidbits<br><small>Model &amp; cyclone charts</small></span>
+            </a>
+          </div>
+          <div class="col-md-3 col-6">
+            <a href="https://nwp.ncmrwf.gov.in/" target="_blank" rel="noopener" class="weather-source-link">
+              <i class="fas fa-satellite-dish"></i>
+              <span>NCMRWF<br><small>India NWP guidance</small></span>
+            </a>
+          </div>
+        </div>
+        <p class="weather-sources-note">
+          Forecast cards above use open data from <a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo</a>.
+          IMD, Tropical Tidbits, and NCMRWF don't offer a free embeddable feed, so they're linked here as
+          official references rather than scraped &mdash; useful for cross-checking during monsoon/cyclone season.
+        </p>
+      </div>
+    </div>
+  </section>
+
   <!-- ========== REFERENCES ========== -->
-  <section id="references" class="section-padding section-alt">
+  <!-- class flipped from "section-padding section-alt" to keep the cream/white
+       alternation consistent after inserting the Weather section above -->
+  <section id="references" class="section-padding">
     <div class="container">
       <h2 class="section-title fade-in">References</h2>
       <div class="row g-4">
@@ -530,5 +638,7 @@
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <!-- Custom JS -->
   <script src="js/main.js"></script>
+  <!-- Live weather widget (fetches Open-Meteo client-side; see #weather section) -->
+  <script src="js/weather.js"></script>
 </body>
 </html>
