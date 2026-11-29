@@ -502,7 +502,7 @@
            available run (today, else walks back a few days). -->
       <div class="weather-maps-wrap fade-in">
         <div class="row g-4">
-          <div class="col-md-6">
+          <div class="col-md-4">
             <figure class="weather-map-card">
               <h5 class="weather-embed-title">IMD Satellite Cloud Picture (Infrared)</h5>
               <a href="https://mausam.imd.gov.in/Satellite/3Dasiasec_ir1.jpg" target="_blank" rel="noopener" data-wx-imd-link>
@@ -514,7 +514,7 @@
               </figcaption>
             </figure>
           </div>
-          <div class="col-md-6">
+          <div class="col-md-4">
             <figure class="weather-map-card">
               <h5 class="weather-embed-title">NCMRWF Daily Rainfall Forecast &mdash; All India</h5>
               <a href="https://nwp.ncmrwf.gov.in/" target="_blank" rel="noopener" data-wx-ncmrwf-link>
@@ -523,6 +523,18 @@
               <figcaption class="weather-embed-credit">
                 Source: <a href="https://nwp.ncmrwf.gov.in/" target="_blank" rel="noopener">NCMRWF, MoES</a>
                 <span data-wx-ncmrwf-date></span> &middot; click to enlarge
+              </figcaption>
+            </figure>
+          </div>
+          <div class="col-md-4">
+            <figure class="weather-map-card">
+              <h5 class="weather-embed-title">ECMWF Rain &amp; Sea-Level Pressure Forecast</h5>
+              <a href="https://charts.ecmwf.int/products/medium-mslp-rain?projection=opencharts_southern_asia" target="_blank" rel="noopener" data-wx-ecmwf-link>
+                <img alt="ECMWF forecast chart of 6-hour rainfall and mean sea-level pressure over South Asia" loading="lazy" data-wx-ecmwf>
+              </a>
+              <figcaption class="weather-embed-credit">
+                Source: <a href="https://charts.ecmwf.int/" target="_blank" rel="noopener">&copy; ECMWF</a>, <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener">CC BY 4.0</a>
+                <span data-wx-ecmwf-date></span> &middot; click to enlarge
               </figcaption>
             </figure>
           </div>
@@ -559,7 +571,7 @@
         </div>
         <p class="weather-sources-note">
           Forecast cards above use open data from <a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo</a>.
-          The satellite and rainfall charts are shown directly from IMD and NCMRWF; follow the links for
+          The satellite and forecast charts are shown directly from IMD, NCMRWF and ECMWF (open charts, CC BY 4.0); follow the links for
           the full product suites &mdash; useful for cross-checking during monsoon/cyclone season.
         </p>
       </div>

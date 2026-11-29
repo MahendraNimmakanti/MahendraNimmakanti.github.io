@@ -165,3 +165,31 @@
 
   tryDay(0);
 })();
+
+/* --- ECMWF open chart: rain + MSLP over Southern Asia ----------------------
+   ECMWF's open-charts API (CC BY 4.0, CORS-enabled) returns the URL of the
+   latest rendered chart, so ask it on each page load. */
+(function () {
+  'use strict';
+  const img = document.querySelector('[data-wx-ecmwf]');
+  if (!img) return;
+  const dateEl = document.querySelector('[data-wx-ecmwf-date]');
+  const API = 'https://charts.ecmwf.int/opencharts-api/v1/products/medium-mslp-rain/' +
+    '?projection=opencharts_southern_asia';
+
+  fetch(API)
+    .then(function (r) {
+      if (!r.ok) throw new Error('HTTP ' + r.status);
+      return r.json();
+    })
+    .then(function (d) {
+      img.src = d.data.link.href;
+      // description looks like "Base time: ... Valid time: Sun 29 Nov 2026 12 UTC (+6h) Area : ..."
+      const m = /Valid time:\s*(.*?\))/.exec(d.data.attributes.description || '');
+      if (dateEl && m) dateEl.textContent = '\u00b7 valid ' + m[1];
+    })
+    .catch(function () {
+      img.alt = 'ECMWF chart is not available right now';
+    });
+})();
+
