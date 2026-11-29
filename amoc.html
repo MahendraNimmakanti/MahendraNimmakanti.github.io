@@ -12,8 +12,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Montserrat:wght@400;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
   <!-- Leaflet (interactive map of the observing arrays) -->
   <link href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" rel="stylesheet">
-  <link href="css/style.css?v=20261129d" rel="stylesheet">
-  <link href="css/amoc.css?v=20261129d" rel="stylesheet">
+  <link href="css/style.css?v=20261129f" rel="stylesheet">
+  <link href="css/amoc.css?v=20261129f" rel="stylesheet">
 </head>
 <body class="page-amoc">
 
@@ -69,9 +69,10 @@
     <div class="container">
       <h2 class="section-title">Latest AMOC Research</h2>
       <p class="section-subtitle">
-        The 10 most recently published journal papers on the AMOC. This list is fetched live from
-        <a href="https://openalex.org" target="_blank" rel="noopener">OpenAlex</a> every time the page loads,
-        so a new paper appears at the top and the oldest drops off automatically.
+        The 10 most recently published journal papers on the AMOC, fetched live from
+        <a href="https://openalex.org" target="_blank" rel="noopener">OpenAlex</a> each time the page loads.
+        Open a paper to see the question it asks, its key finding and, where the licence allows, its key figure
+        (hover to magnify, click to enlarge). Summaries are added weekly.
       </p>
       <ol class="amoc-papers" id="amocPapers" aria-live="polite">
         <li class="amoc-paper-loading"><i class="fas fa-spinner fa-spin"></i> Loading the newest papers&hellip;</li>
@@ -127,7 +128,7 @@
         </div>
       </div>
       <p class="amoc-map-note">
-        Array lines are drawn approximately for illustration. Basemap: Esri, GEBCO, NOAA, National Geographic, and other contributors.
+        Array lines are drawn approximately for illustration. Basemap: NASA Blue Marble imagery via NASA GIBS (public domain).
       </p>
     </div>
   </section>
@@ -136,6 +137,17 @@
   <section id="details" class="section-padding section-alt">
     <div class="container amoc-details">
       <h2 class="section-title">What Is the AMOC?</h2>
+      <!-- Global picture: NASA Earth Observatory graphic (public domain) -->
+      <figure class="amoc-global">
+        <img src="assets/amoc/thermohaline_nasa.webp" width="1100" height="690" loading="lazy"
+             alt="World map of the global thermohaline circulation: warm surface currents in red and cold deep currents in blue, with deep water formation in the North Atlantic and around Antarctica">
+        <figcaption>
+          The global ocean &ldquo;conveyor belt&rdquo;. The AMOC is its Atlantic branch: warm surface water (red) flows north,
+          sinks where deep water forms in the North Atlantic, and returns south at depth (blue).
+          <span class="amoc-fig-credit">Image: Robert Simmon, NASA Earth Observatory (public domain), via
+          <a href="https://commons.wikimedia.org/wiki/File:Thermohaline_Circulation_2.png" target="_blank" rel="noopener">Wikimedia Commons</a>.</span>
+        </figcaption>
+      </figure>
       <div class="row g-4 mt-1">
         <div class="col-lg-6">
           <h5><i class="fas fa-arrows-rotate"></i> The ocean&rsquo;s conveyor belt</h5>
@@ -187,8 +199,8 @@
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
-  <script src="js/main.js?v=20261129d"></script>
+  <script src="js/main.js?v=20261129f"></script>
   <!-- Live paper list (OpenAlex) + observing-array map (Leaflet) -->
-  <script src="js/amoc.js?v=20261129d"></script>
+  <script src="js/amoc.js?v=20261129f"></script>
 </body>
 </html>

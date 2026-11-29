@@ -1,0 +1,142 @@
+{
+ "papers": {
+  "https://openalex.org/W7161685630": {
+   "doi": "https://doi.org/10.1029/2026gl124004",
+   "title": "Data‐Driven Insights Into the Deterministic and Stochastic Dynamics of Atlantic Meridional Overturning Circulation Transitions",
+   "date": "2026-11-18",
+   "license": "cc-by-nc",
+   "figure_allowed": true,
+   "summary": {
+    "question": "What causes the abrupt collapses and recoveries of the AMOC seen during the last ice age?",
+    "finding": "A neural-network model trained on 32,000 years of climate-model output reproduces how the AMOC flips between states. AMOC collapses look more deterministic and predictable, while recoveries are mainly triggered by random (stochastic) forcing.",
+    "why": "Knowing whether AMOC tipping is predictable helps judge how much early warning we might get of a future collapse."
+   },
+   "summary_source": "Summary of the published abstract"
+  },
+  "https://openalex.org/W7226158584": {
+   "doi": "https://doi.org/10.1029/2026gl125573",
+   "title": "Southern Ocean Control on the Relationship Between AMOC Slowdown and ITCZ Shift in CMIP6 Models",
+   "date": "2026-11-14",
+   "license": "cc-by-nc",
+   "figure_allowed": true,
+   "summary": {
+    "question": "Does a weakening AMOC always push the tropical rain belt (ITCZ) southward?",
+    "finding": "No. Across CMIP6 models there is only a weak link between AMOC decline and ITCZ shift. Even models with a strong AMOC slowdown can shift the ITCZ north or south, depending on how fast the Southern Ocean warms.",
+    "why": "Tropical rainfall, including monsoons, may depend as much on Southern Ocean warming as on the AMOC itself."
+   },
+   "summary_source": "Summary of the published abstract"
+  },
+  "https://openalex.org/W7225656484": {
+   "doi": "https://doi.org/10.1016/j.quascirev.2026.110370",
+   "title": "Hydro-ecological responses to AMOC in North China during Heinrich 4 and 5 stadials",
+   "date": "2026-11-09",
+   "license": null,
+   "figure_allowed": false,
+   "summary": null
+  },
+  "https://openalex.org/W7225308316": {
+   "doi": "https://doi.org/10.1175/jcli-d-26-0085.1",
+   "title": "Radiative effects of decreased North America and European aerosols weaken the AMOC via wind-driven freshwater advection",
+   "date": "2026-11-05",
+   "license": null,
+   "figure_allowed": false,
+   "summary": {
+    "question": "Could cleaner air over North America and Europe have helped weaken the AMOC since the 1980s?",
+    "finding": "In coupled model experiments, fewer aerosols change the winds over the Arctic and subtropical North Atlantic. This pushes extra freshwater into the Labrador Sea, suppressing deep convection and weakening the AMOC. CMIP6 models show consistent circulation responses.",
+    "why": "Air-quality improvements, though beneficial, may have side effects on ocean circulation that need to be accounted for."
+   },
+   "summary_source": "Summary of the published abstract"
+  },
+  "https://openalex.org/W7225340793": {
+   "doi": "https://doi.org/10.1029/2026gl122497",
+   "title": "Seasonal and Interannual Variability of the Wind‐Driven Component of the Atlantic Meridional Overturning Circulation Transport at the Equator",
+   "date": "2026-11-05",
+   "license": "cc-by",
+   "figure_allowed": true,
+   "summary": {
+    "question": "What controls how much AMOC water crosses the equator from season to season and year to year?",
+    "finding": "In ECCO ocean estimates (1992–2017) the mean cross-equatorial AMOC transport is 12.8 Sv, with a seasonal swing of about 8.5 Sv (peak in February, minimum in August). Year-to-year changes are driven mainly by remote extratropical winds, not local equatorial winds.",
+    "why": "Separating wind-driven variability from long-term change is essential for detecting a real AMOC trend."
+   },
+   "summary_source": "Summary of the published abstract"
+  },
+  "https://openalex.org/W7160614771": {
+   "doi": "https://doi.org/10.1038/s43247-026-04130-6",
+   "title": "Cascading impacts of Atlantic meridional overturning circulation weakening and collapse on marine biogeochemistry",
+   "date": "2026-11-04",
+   "license": "cc-by-nc-nd",
+   "figure_allowed": false,
+   "summary": {
+    "question": "What happens to ocean carbon uptake, productivity and oxygen if the AMOC collapses?",
+    "finding": "In the NASA-GISS Earth system model, a collapse changes ocean carbon uptake, productivity, oxygen and carbon storage. Effects vary by region and are largest in the Northern Hemisphere; the committed changes take 2–3 centuries to fully unfold.",
+    "why": "An AMOC tipping point would lock in long-lasting changes to marine ecosystems and the ocean carbon sink."
+   },
+   "summary_source": "Summary of the published abstract"
+  },
+  "https://openalex.org/W7225639959": {
+   "doi": "https://doi.org/10.1029/2025jc023947",
+   "title": "What Sets the AMOC's Sensitivity to CO 2 Forcing? The Role of Background Mean‐State and Density Balance",
+   "date": "2026-11-01",
+   "license": "cc-by",
+   "figure_allowed": true,
+   "summary": {
+    "question": "Why do climate models disagree so much about how strongly the AMOC will weaken under rising CO2?",
+    "finding": "Models whose western subpolar North Atlantic is far from a balance between temperature and salinity effects on density weaken much more. Salinity-dominated models start strongest but decline most; balanced models keep Nordic Seas convection and decline least.",
+    "why": "Checking models' ocean density structure against observations could narrow the large uncertainty in future AMOC projections."
+   },
+   "summary_source": "Summary of the published abstract"
+  },
+  "https://openalex.org/W7236116479": {
+   "doi": "https://doi.org/10.1029/2026pa005483",
+   "title": "Influence of Particle and Transport Effects on 231 Pa/ 230 Th Sensitivity to AMOC Changes",
+   "date": "2026-11-01",
+   "license": "cc-by",
+   "figure_allowed": true,
+   "summary": {
+    "question": "How reliable is the sediment 231Pa/230Th ratio as a record of past AMOC strength?",
+    "finding": "In the Bern3D model the ratio does respond to AMOC changes, but the response depends on location, background climate and circulation strength. Regions controlled by water transport give consistent signals; regions dominated by particle effects do not.",
+    "why": "This tells paleoclimate scientists where to take sediment cores to reconstruct past AMOC changes most reliably."
+   },
+   "summary_source": "Summary of the published abstract"
+  },
+  "https://openalex.org/W7221569444": {
+   "doi": "https://doi.org/10.1088/2752-5295/aeb326",
+   "title": "Weakened Atlantic meridional overturning circulation redistributes heat from Atlantic to Indo-Pacific and enhances global ocean heat uptake efficiency",
+   "date": "2026-10-30",
+   "license": "cc-by",
+   "figure_allowed": true,
+   "summary": {
+    "question": "Where does the extra heat go when the AMOC weakens, and how does it spread to other oceans?",
+    "finding": "A weaker AMOC has moved heat from the subpolar North Atlantic to the lower-latitude and South Atlantic over the last four decades. By 2100, ocean waves and the Southern Ocean carry this signal into the Indo-Pacific, causing basin-wide warming.",
+    "why": "A weakening AMOC reshapes where the ocean stores heat worldwide, including the Indian Ocean next to the monsoon region."
+   },
+   "summary_source": "Summary of the published abstract",
+   "figure": {
+    "src": "assets/amoc/li2026_fig8.webp",
+    "number": "Figure 8",
+    "caption": "Ocean heat content anomalies by latitude and time (free- minus fixed-AMOC simulations) in (a) the Atlantic, (b) the Indo-Pacific and (c) the global ocean, 1980–2100. (d–f) The corresponding transport-gradient anomalies in a simplified 1.5-layer reduced-gravity model. Warming (red) reaches the Indo-Pacific later as the AMOC signal spreads.",
+    "credit": "Li, K.-Y. & Liu, W. (2026), Environ. Res.: Climate 5, 045020, Figure 8. CC BY 4.0"
+   }
+  },
+  "https://openalex.org/W7163220039": {
+   "doi": "https://doi.org/10.5194/acp-26-14939-2026",
+   "title": "Aerosol–cloud interactions influence the climate response to AMOC weakening",
+   "date": "2026-10-23",
+   "license": "cc-by",
+   "figure_allowed": true,
+   "summary": {
+    "question": "How do aerosols and clouds respond when the AMOC weakens by 60%?",
+    "finding": "Northern Hemisphere aerosol burden rises by 41%, mainly from more Saharan dust, and cloud properties change. Regional cloud effects are large, but they largely cancel in the global mean (+0.21 W m⁻²), while expanded sea ice and snow reflect more sunlight (−0.83 W m⁻²).",
+    "why": "Aerosol–cloud responses are a missing piece in estimating how strongly an AMOC slowdown cools the Northern Hemisphere."
+   },
+   "summary_source": "Summary of the published abstract",
+   "figure": {
+    "src": "assets/amoc/vella2026_fig3.webp",
+    "number": "Figure 3",
+    "caption": "Aerosol response to a 60% AMOC slowdown: (a, b) total aerosol burden map and zonal mean, (c, d) aerosol optical thickness, (e) particulate matter and (f) extinction as latitude–pressure sections. Red shading over North Africa and the North Atlantic shows the dust-driven increase.",
+    "credit": "Vella, R. & Lohmann, U. (2026), Atmos. Chem. Phys. 26, 14939, Figure 3. CC BY 4.0"
+   }
+  }
+ },
+ "updated": "2026-11-29"
+}

@@ -121,6 +121,20 @@
   font-weight: 700;
 }
 
+/* Permanent array labels on the satellite basemap */
+.leaflet-tooltip.amoc-map-label {
+  background: rgba(27, 73, 101, 0.88);
+  color: #fff;
+  border: none;
+  border-radius: 4px;
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: 0.75rem;
+  padding: 2px 7px;
+  box-shadow: none;
+}
+.leaflet-tooltip.amoc-map-label::before { display: none; }
+
 .amoc-map-note {
   font-size: 0.78rem;
   color: #636e72;
@@ -158,3 +172,110 @@
   .amoc-hero-title { font-size: 1.8rem; }
   .amoc-map { height: 360px; }
 }
+
+/* ============================================
+   Paper cards (expandable): question → finding → why → key figure
+   ============================================ */
+.amoc-paper-more {
+  margin-top: 0.6rem;
+  background: var(--bg-alt);
+  border-radius: 6px;
+  border-left: 3px solid var(--accent);
+}
+.amoc-paper-more > summary {
+  cursor: pointer;
+  list-style: none;
+  padding: 0.6rem 0.9rem;
+  display: flex;
+  gap: 0.6rem;
+  align-items: baseline;
+}
+.amoc-paper-more > summary::-webkit-details-marker { display: none; }
+.amoc-paper-more > summary::after {
+  content: '\25BE';            /* ▾ */
+  margin-left: auto;
+  color: var(--secondary);
+  transition: transform 0.2s;
+}
+.amoc-paper-more[open] > summary::after { transform: rotate(180deg); }
+.amoc-q-label {
+  flex: none;
+  font-family: 'Montserrat', sans-serif;
+  font-size: 0.7rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: #fff;
+  background: var(--secondary);
+  border-radius: 3px;
+  padding: 1px 6px;
+}
+.amoc-q { font-style: italic; color: var(--primary); }
+.amoc-paper-body { padding: 0 0.9rem 0.9rem; font-size: 0.93rem; }
+.amoc-paper-body p { margin-bottom: 0.5rem; }
+.amoc-src-note, .amoc-fig-link span { font-size: 0.8rem; color: #636e72; }
+.amoc-badge {
+  font-size: 0.7rem;
+  font-weight: 700;
+  color: var(--primary);
+  background: rgba(212, 168, 67, 0.25);
+  border-radius: 3px;
+  padding: 0 6px;
+}
+
+/* Key figure: hover magnifier + click to enlarge */
+.amoc-fig { margin: 0.8rem 0 0; }
+.amoc-fig-frame {
+  position: relative;
+  cursor: zoom-in;
+  overflow: hidden;
+  border: 1px solid #E8E6E1;
+  border-radius: 6px;
+  background: #fff;
+}
+.amoc-fig-frame img { display: block; width: 100%; height: auto; }
+.amoc-lens {
+  position: absolute;
+  width: 170px;
+  height: 170px;
+  border-radius: 50%;
+  border: 3px solid var(--accent);
+  box-shadow: var(--shadow-lg);
+  background-repeat: no-repeat;
+  background-color: #fff;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.15s;
+}
+.amoc-fig-hint {
+  position: absolute;
+  right: 8px;
+  bottom: 8px;
+  font-size: 0.72rem;
+  color: #fff;
+  background: rgba(27, 73, 101, 0.8);
+  border-radius: 3px;
+  padding: 1px 6px;
+}
+.amoc-fig figcaption, .amoc-global figcaption { font-size: 0.82rem; color: #4a5459; margin-top: 0.4rem; }
+.amoc-fig-credit { display: block; font-size: 0.76rem; color: #636e72; margin-top: 0.2rem; }
+@media (hover: none) { .amoc-lens { display: none; } }
+
+.amoc-lightbox {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  background: rgba(10, 25, 35, 0.92);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  cursor: zoom-out;
+}
+.amoc-lightbox img { max-width: 100%; max-height: 85vh; background: #fff; border-radius: 4px; }
+.amoc-lightbox p { color: #dfe6e9; font-size: 0.8rem; margin-top: 0.6rem; text-align: center; }
+
+/* Global conveyor-belt picture */
+.amoc-global { max-width: 900px; margin: 1.5rem auto 0.5rem; text-align: center; }
+.amoc-global img { width: 100%; height: auto; border-radius: 8px; box-shadow: var(--shadow-md); }

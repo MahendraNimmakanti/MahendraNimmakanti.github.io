@@ -81,7 +81,8 @@ def main() -> int:
         "",
         *[describe(w) for w in new],
         "",
-        "The [AMOC page](https://mahendranimmakanti.github.io/amoc.html) already shows the 10 newest automatically.",
+        "The [AMOC page](https://mahendranimmakanti.github.io/amoc.html) already shows the 10 newest automatically,",
+        "with summaries added in this same weekly run. Open-licence papers can also get a key figure — ask Claude to add it.",
         "_Sent by the weekly `amoc-alert` workflow. Close this issue once read._",
     ]
     ISSUE_PATH.write_text("\n".join(body) + "\n")
