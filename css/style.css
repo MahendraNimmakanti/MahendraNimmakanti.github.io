@@ -1368,3 +1368,26 @@ a:hover {
     row-gap: 1rem;
   }
 }
+
+/* ---- Navbar "More" dropdown (Experience, Education, Conferences, References) ---- */
+#mainNav .dropdown-menu {
+  background: var(--primary);
+  border: none;
+  box-shadow: var(--shadow-md);
+}
+#mainNav .dropdown-item {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  font-size: 0.8rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  color: rgba(255, 255, 255, 0.85);
+}
+#mainNav .dropdown-item:hover,
+#mainNav .dropdown-item:focus {
+  background: rgba(255, 255, 255, 0.1);
+  color: var(--accent);
+}
+@media (min-width: 992px) and (max-width: 1199.98px) {
+  #mainNav .nav-link { padding: 0.5rem 0.55rem; font-size: 0.8rem; }
+}

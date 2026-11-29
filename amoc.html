@@ -12,8 +12,8 @@
   <link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Montserrat:wght@400;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
   <!-- Leaflet (interactive map of the observing arrays) -->
   <link href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" rel="stylesheet">
-  <link href="css/style.css?v=20261129c" rel="stylesheet">
-  <link href="css/amoc.css?v=20261129c" rel="stylesheet">
+  <link href="css/style.css?v=20261129d" rel="stylesheet">
+  <link href="css/amoc.css?v=20261129d" rel="stylesheet">
 </head>
 <body class="page-amoc">
 
@@ -28,10 +28,20 @@
         <ul class="navbar-nav ms-auto">
           <li class="nav-item"><a class="nav-link" href="index.html#about">About</a></li>
           <li class="nav-item"><a class="nav-link" href="index.html#research">Research</a></li>
-          <li class="nav-item"><a class="nav-link" href="index.html#publications">Publications</a></li>
-          <li class="nav-item"><a class="nav-link" href="index.html#awards">Awards</a></li>
           <li class="nav-item"><a class="nav-link" href="index.html#weather">Weather</a></li>
           <li class="nav-item"><a class="nav-link active" href="amoc.html" aria-current="page">AMOC</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#publications">Publications</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#awards">Awards</a></li>
+          <!-- secondary sections live in a dropdown so the bar fits on one row -->
+          <li class="nav-item dropdown">
+            <button class="nav-link dropdown-toggle border-0 bg-transparent" type="button" data-bs-toggle="dropdown" aria-expanded="false">More</button>
+            <ul class="dropdown-menu dropdown-menu-end">
+              <li><a class="dropdown-item" href="index.html#experience">Experience</a></li>
+              <li><a class="dropdown-item" href="index.html#education">Education</a></li>
+              <li><a class="dropdown-item" href="index.html#conferences">Conferences</a></li>
+              <li><a class="dropdown-item" href="index.html#references">References</a></li>
+            </ul>
+          </li>
           <li class="nav-item"><a class="nav-link" href="index.html#contact">Contact</a></li>
         </ul>
       </div>
@@ -177,8 +187,8 @@
 
   <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
-  <script src="js/main.js?v=20261129c"></script>
+  <script src="js/main.js?v=20261129d"></script>
   <!-- Live paper list (OpenAlex) + observing-array map (Leaflet) -->
-  <script src="js/amoc.js?v=20261129c"></script>
+  <script src="js/amoc.js?v=20261129d"></script>
 </body>
 </html>
