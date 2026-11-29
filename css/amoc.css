@@ -1,0 +1,160 @@
+/* ============================================
+   AMOC page (amoc.html) — builds on style.css variables
+   ============================================ */
+
+/* Intro banner: sits under the fixed navbar */
+.amoc-hero {
+  background: linear-gradient(135deg, var(--primary) 0%, #123447 60%, var(--secondary) 140%);
+  color: var(--text-white);
+  padding: 7rem 0 3rem;
+}
+
+.amoc-hero-title {
+  font-size: 2.4rem;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--text-white);
+}
+
+.amoc-hero-sub {
+  max-width: 720px;
+  margin: 0.8rem auto 1.5rem;
+  font-size: 1.1rem;
+  opacity: 0.9;
+}
+
+.amoc-jump {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  justify-content: center;
+}
+
+/* ---- Latest papers list ---- */
+.amoc-papers {
+  max-width: 900px;
+  margin: 0 auto;
+  padding-left: 1.5rem;
+}
+
+.amoc-paper {
+  padding: 0.9rem 0;
+  border-bottom: 1px solid #E8E6E1;
+}
+
+.amoc-paper::marker {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.amoc-paper-title {
+  font-family: 'Montserrat', sans-serif;
+  font-weight: 600;
+  color: var(--primary);
+  line-height: 1.4;
+}
+
+.amoc-paper-title:hover {
+  color: var(--secondary);
+}
+
+.amoc-paper-meta {
+  font-size: 0.9rem;
+  margin-top: 0.25rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+.amoc-paper-date {
+  color: var(--secondary);
+  font-weight: 700;
+}
+
+.amoc-paper-journal {
+  color: #4a5459;
+}
+
+.amoc-paper-authors {
+  font-size: 0.85rem;
+  color: #636e72;
+}
+
+.amoc-paper-loading {
+  list-style: none;
+  text-align: center;
+  color: #636e72;
+  padding: 1.5rem 0;
+}
+
+.amoc-updated {
+  font-size: 0.8rem;
+  color: #636e72;
+  margin-top: 1rem;
+}
+
+/* ---- Observation map ---- */
+.amoc-map {
+  height: 540px;
+  border-radius: 8px;
+  box-shadow: var(--shadow-md);
+  z-index: 0; /* keep Leaflet panes under the fixed navbar */
+}
+
+.amoc-array-card {
+  height: 100%;
+  background: #fff;
+  border-radius: 8px;
+  border-top: 4px solid var(--array-color);
+  box-shadow: var(--shadow-sm);
+  padding: 1.1rem 1.2rem;
+  font-size: 0.92rem;
+}
+
+.amoc-array-card h5 {
+  color: var(--primary);
+  font-size: 1.05rem;
+}
+
+.amoc-array-card h5 small {
+  color: var(--array-color);
+  font-weight: 700;
+}
+
+.amoc-map-note {
+  font-size: 0.78rem;
+  color: #636e72;
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.amoc-popup a {
+  display: inline-block;
+  margin-top: 0.3rem;
+}
+
+/* ---- Details ---- */
+.amoc-details h5 {
+  color: var(--primary);
+  margin-top: 1.2rem;
+}
+
+.amoc-details h5 i {
+  color: var(--accent);
+  margin-right: 0.35rem;
+}
+
+.amoc-refs {
+  font-size: 0.88rem;
+  padding-left: 1.1rem;
+}
+
+.amoc-refs li {
+  margin-bottom: 0.4rem;
+}
+
+@media (max-width: 576px) {
+  .amoc-hero { padding: 6rem 0 2.5rem; }
+  .amoc-hero-title { font-size: 1.8rem; }
+  .amoc-map { height: 360px; }
+}

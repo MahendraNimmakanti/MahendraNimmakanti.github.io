@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AMOC Watch | Dr. Mahendra Nimmakanti</title>
+  <meta name="description" content="Atlantic Meridional Overturning Circulation (AMOC): the 10 newest research papers (auto-updated), a map of the AMOC observing arrays, and a short scientific overview.">
+
+  <!-- Same stack as index.html so the two pages look identical -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Montserrat:wght@400;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet">
+  <!-- Leaflet (interactive map of the observing arrays) -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+  <link href="css/amoc.css" rel="stylesheet">
+</head>
+<body class="page-amoc">
+
+  <!-- ========== NAVBAR (links point back to sections of index.html) ========== -->
+  <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNav">
+    <div class="container">
+      <a class="navbar-brand" href="index.html">Mahendra Nimmakanti</a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav ms-auto">
+          <li class="nav-item"><a class="nav-link" href="index.html#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#research">Research</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#publications">Publications</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#awards">Awards</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#weather">Weather</a></li>
+          <li class="nav-item"><a class="nav-link active" href="amoc.html" aria-current="page">AMOC</a></li>
+          <li class="nav-item"><a class="nav-link" href="index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+  </nav>
+
+  <!-- ========== INTRO ========== -->
+  <header class="amoc-hero">
+    <div class="container text-center">
+      <h1 class="amoc-hero-title">AMOC Watch</h1>
+      <p class="amoc-hero-sub">
+        The Atlantic Meridional Overturning Circulation &mdash; the latest research, where it is measured,
+        and why it matters for climate, including the Indian monsoon.
+      </p>
+      <div class="amoc-jump">
+        <a href="#latest" class="btn btn-outline-light btn-sm"><i class="fas fa-newspaper"></i> Latest papers</a>
+        <a href="#observations" class="btn btn-outline-light btn-sm"><i class="fas fa-map-location-dot"></i> Observation map</a>
+        <a href="#details" class="btn btn-outline-light btn-sm"><i class="fas fa-water"></i> What is the AMOC?</a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========== LATEST RESEARCH (auto-updated, see js/amoc.js) ========== -->
+  <section id="latest" class="section-padding section-alt">
+    <div class="container">
+      <h2 class="section-title">Latest AMOC Research</h2>
+      <p class="section-subtitle">
+        The 10 most recently published journal papers on the AMOC. This list is fetched live from
+        <a href="https://openalex.org" target="_blank" rel="noopener">OpenAlex</a> every time the page loads,
+        so a new paper appears at the top and the oldest drops off automatically.
+      </p>
+      <ol class="amoc-papers" id="amocPapers" aria-live="polite">
+        <li class="amoc-paper-loading"><i class="fas fa-spinner fa-spin"></i> Loading the newest papers&hellip;</li>
+      </ol>
+      <p class="amoc-updated text-center" id="amocUpdated">&nbsp;</p>
+    </div>
+  </section>
+
+  <!-- ========== OBSERVATION MAP ========== -->
+  <section id="observations" class="section-padding">
+    <div class="container">
+      <h2 class="section-title">AMOC Observing Arrays</h2>
+      <p class="section-subtitle">
+        The AMOC is monitored by moored instrument arrays that span the Atlantic at fixed latitudes.
+        Click a line on the map for details.
+      </p>
+      <div id="amocMap" class="amoc-map" role="img"
+           aria-label="Map of the Atlantic Ocean showing the RAPID-MOCHA, OSNAP, MOVE and SAMBA AMOC observing arrays"></div>
+
+      <div class="row g-4 mt-2">
+        <div class="col-md-6 col-lg-3">
+          <div class="amoc-array-card" style="--array-color:#C0392B">
+            <h5>RAPID&ndash;MOCHA <small>26.5&deg;N</small></h5>
+            <p>The longest continuous AMOC record, running since April 2004 from Florida to the Canary Islands.
+              It measures a mean overturning of about 17 Sv (1 Sv = one million m&sup3; per second) with large
+              seasonal and year-to-year swings.</p>
+            <a href="https://rapid.ac.uk/" target="_blank" rel="noopener">rapid.ac.uk <i class="fas fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="amoc-array-card" style="--array-color:#2E8B7A">
+            <h5>OSNAP <small>~53&ndash;60&deg;N</small></h5>
+            <p>Overturning in the Subpolar North Atlantic Program, running since 2014 from Labrador to Greenland
+              to Scotland. It showed that most of the overturning happens east of Greenland, not in the Labrador Sea.</p>
+            <a href="https://www.o-snap.org/" target="_blank" rel="noopener">o-snap.org <i class="fas fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="amoc-array-card" style="--array-color:#8E44AD">
+            <h5>MOVE <small>16&deg;N</small></h5>
+            <p>Meridional Overturning Variability Experiment in the western tropical Atlantic, east of the
+              Lesser Antilles. Since 2000 it has tracked the deep, southward-flowing North Atlantic Deep Water.</p>
+            <a href="https://www.oceansites.org/" target="_blank" rel="noopener">OceanSITES <i class="fas fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </div>
+        <div class="col-md-6 col-lg-3">
+          <div class="amoc-array-card" style="--array-color:#D4A843">
+            <h5>SAMBA <small>34.5&deg;S</small></h5>
+            <p>South Atlantic MOC Basin-wide Array between Brazil and South Africa. It reveals highly variable
+              upper and abyssal overturning cells where Atlantic, Indian and Southern Ocean waters meet.</p>
+            <a href="https://www.aoml.noaa.gov/phod/SAMOC_international/" target="_blank" rel="noopener">SAMOC <i class="fas fa-arrow-up-right-from-square"></i></a>
+          </div>
+        </div>
+      </div>
+      <p class="amoc-map-note">
+        Array lines are drawn approximately for illustration. Basemap: Esri, GEBCO, NOAA, National Geographic, and other contributors.
+      </p>
+    </div>
+  </section>
+
+  <!-- ========== DETAILS ========== -->
+  <section id="details" class="section-padding section-alt">
+    <div class="container amoc-details">
+      <h2 class="section-title">What Is the AMOC?</h2>
+      <div class="row g-4 mt-1">
+        <div class="col-lg-6">
+          <h5><i class="fas fa-arrows-rotate"></i> The ocean&rsquo;s conveyor belt</h5>
+          <p>Warm, salty surface water flows north through the Atlantic (the Gulf Stream and North Atlantic Current),
+            releases heat to the atmosphere, becomes cold and dense, and sinks in the subpolar North Atlantic
+            and Nordic Seas. It then returns south at depth as North Atlantic Deep Water. This overturning carries
+            roughly a petawatt of heat northward and helps keep northwestern Europe mild.</p>
+
+          <h5><i class="fas fa-arrow-trend-down"></i> Is it weakening?</h5>
+          <p>Direct measurements began only in 2004, so long-term trends rely on indirect &ldquo;fingerprints&rdquo;
+            such as sea-surface temperature patterns. These suggest the AMOC has weakened by about 15% since the
+            mid-20th century (Caesar et al., 2018). The RAPID array recorded a lower-overturning state after 2008
+            (Smeed et al., 2018). The IPCC AR6 assesses that the AMOC is <em>very likely</em> to decline over the
+            21st century. It has <em>medium confidence</em> that there will be no abrupt collapse before 2100.</p>
+        </div>
+        <div class="col-lg-6">
+          <h5><i class="fas fa-cloud-showers-heavy"></i> Why it matters for the Indian monsoon</h5>
+          <p>A weaker AMOC cools the North Atlantic and shifts the tropical rain belt (ITCZ) southward, which tends
+            to weaken the Asian and Indian summer monsoons. Past abrupt AMOC slowdowns line up with weak-monsoon
+            episodes in Arabian Sea records (Gupta et al., 2003). Understanding these AMOC&ndash;monsoon links,
+            and the possibility of linked tipping points, is part of my
+            <a href="index.html#research">research</a>.</p>
+
+          <h5><i class="fas fa-book-open"></i> Key references</h5>
+          <ul class="amoc-refs">
+            <li>Caesar, L. et al. (2018). Observed fingerprint of a weakening Atlantic Ocean overturning circulation. <em>Nature</em>. <a href="https://doi.org/10.1038/s41586-018-0006-5" target="_blank" rel="noopener">DOI</a></li>
+            <li>Smeed, D. A. et al. (2018). The North Atlantic Ocean is in a state of reduced overturning. <em>Geophysical Research Letters</em>. <a href="https://doi.org/10.1002/2017GL076350" target="_blank" rel="noopener">DOI</a></li>
+            <li>McCarthy, G. D. et al. (2015). Measuring the Atlantic Meridional Overturning Circulation at 26&deg;N. <em>Progress in Oceanography</em>. <a href="https://doi.org/10.1016/j.pocean.2014.10.006" target="_blank" rel="noopener">DOI</a></li>
+            <li>Lozier, M. S. et al. (2019). A sea change in our view of overturning in the subpolar North Atlantic. <em>Science</em>. <a href="https://doi.org/10.1126/science.aau6592" target="_blank" rel="noopener">DOI</a></li>
+            <li>Kersal&eacute;, M. et al. (2020). Highly variable upper and abyssal overturning cells in the South Atlantic. <em>Science Advances</em>. <a href="https://doi.org/10.1126/sciadv.aba7573" target="_blank" rel="noopener">DOI</a></li>
+            <li>Gupta, A. K. et al. (2003). Abrupt changes in the Asian southwest monsoon during the Holocene and their links to the North Atlantic Ocean. <em>Nature</em>. <a href="https://doi.org/10.1038/nature01340" target="_blank" rel="noopener">DOI</a></li>
+            <li>Fox-Kemper, B. et al. (2021). Ocean, Cryosphere and Sea Level Change. In <em>IPCC AR6 WG1</em>, Chapter 9. <a href="https://doi.org/10.1017/9781009157896.011" target="_blank" rel="noopener">DOI</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer-section">
+    <div class="container text-center">
+      <p class="footer-copy">&copy; 2026 Dr. Mahendra Nimmakanti. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <button id="scrollTopBtn" class="scroll-top-btn" title="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+  <script src="js/main.js"></script>
+  <!-- Live paper list (OpenAlex) + observing-array map (Leaflet) -->
+  <script src="js/amoc.js"></script>
+</body>
+</html>

@@ -1,0 +1,50 @@
+# Weekly AMOC new-paper alert.
+# Every Monday it runs tools/amoc_alert.py. If new AMOC journal papers appeared
+# since last week, it opens a GitHub issue listing them; GitHub then e-mails the
+# repository owner. The list of already-seen papers (data/amoc_seen.json) is
+# committed back so the same paper is never reported twice.
+name: AMOC weekly paper alert
+
+on:
+  schedule:
+    - cron: "30 3 * * 1"   # Mondays 03:30 UTC (09:00 IST)
+  workflow_dispatch:        # allows a manual "Run workflow" from the Actions tab
+
+permissions:
+  contents: write   # commit data/amoc_seen.json
+  issues: write     # open the alert issue
+
+concurrency:
+  group: amoc-alert
+  cancel-in-progress: false
+
+jobs:
+  alert:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check OpenAlex for new AMOC papers
+        run: python tools/amoc_alert.py
+
+      - name: Open alert issue
+        if: hashFiles('amoc_issue.md') != ''
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          gh issue create \
+            --title "New AMOC papers – week of $(date -u +%Y-%m-%d)" \
+            --body-file amoc_issue.md \
+            --assignee "${{ github.repository_owner }}"
+
+      - name: Save seen-paper list
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/amoc_seen.json
+          git diff --cached --quiet || git commit -m "AMOC alert: update seen-paper list [skip ci]"
+          git push
