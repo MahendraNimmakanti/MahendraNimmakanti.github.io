@@ -1282,6 +1282,16 @@ a:hover {
   min-height: 200px;
 }
 
+/* IMD satellite image is near-square and was dominating the row; cap its
+   height (about the same as the NCMRWF chart beside it) and centre it. */
+.weather-map-card img[data-wx-imd] {
+  width: auto;
+  max-width: 100%;
+  max-height: 340px;
+  min-height: 0;
+  margin: 0 auto;
+}
+
 .weather-embed-title {
   text-align: center;
   margin-bottom: 1rem;
