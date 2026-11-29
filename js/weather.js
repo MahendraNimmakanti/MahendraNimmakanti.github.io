@@ -121,3 +121,47 @@
     }
   });
 })();
+
+/* --- Official charts: IMD satellite + NCMRWF rainfall forecast -------------
+   IMD's satellite URL never changes, so add a cache-buster to always show the
+   latest pass. NCMRWF's chart lives under a dated folder that can lag ~1 day,
+   so try today first and fall back day by day (an <img> fires onerror when the
+   server returns an HTML placeholder instead of a PNG). */
+(function () {
+  'use strict';
+
+  const imd = document.querySelector('[data-wx-imd]');
+  if (imd) {
+    const bust = '?t=' + Math.floor(Date.now() / 600000); // changes every 10 min
+    imd.src = 'https://mausam.imd.gov.in/Satellite/3Dasiasec_ir1.jpg' + bust;
+  }
+
+  const nc = document.querySelector('[data-wx-ncmrwf]');
+  if (!nc) return;
+  const link = document.querySelector('[data-wx-ncmrwf-link]');
+  const dateEl = document.querySelector('[data-wx-ncmrwf-date]');
+  const MAX_DAYS_BACK = 4;
+
+  function ymd(d) {
+    // NCMRWF folders use India's calendar date (YYYY-MM-DD in IST)
+    return d.toLocaleDateString('en-CA', { timeZone: 'Asia/Kolkata' });
+  }
+
+  function tryDay(back) {
+    if (back > MAX_DAYS_BACK) {
+      nc.alt = 'NCMRWF rainfall chart is not available right now';
+      return;
+    }
+    const d = new Date(Date.now() - back * 86400000);
+    const day = ymd(d);
+    const url = 'https://nwp.ncmrwf.gov.in/Data/mihir/' + day + '/NCUMG-AIMR/NCUMG_AIMR_FCST.png';
+    nc.onerror = function () { tryDay(back + 1); };
+    nc.onload = function () {
+      if (link) link.href = url;
+      if (dateEl) dateEl.textContent = '\u00b7 model run ' + day;
+    };
+    nc.src = url;
+  }
+
+  tryDay(0);
+})();

@@ -485,16 +485,37 @@
       </div>
       <p class="weather-updated text-center fade-in" id="weatherUpdated">&nbsp;</p>
 
-      <div class="weather-embed-wrap fade-in">
-        <h5 class="weather-embed-title">Live Wind &amp; Wave Map &mdash; Nellore Coast, Bay of Bengal</h5>
-        <div class="ratio ratio-16x9 weather-embed-frame">
-          <iframe
-            src="https://embed.windy.com/embed2.html?lat=14.45&amp;lon=80.20&amp;zoom=7&amp;level=surface&amp;overlay=wind&amp;menu=&amp;message=true&amp;marker=&amp;calendar=now&amp;pressure=&amp;type=map&amp;location=coordinates&amp;detail=&amp;metricWind=default&amp;metricTemp=default&amp;radarRange=-1"
-            loading="lazy"
-            title="Live wind and wave map for the Nellore coast, via Windy.com">
-          </iframe>
+      <!-- Official charts hot-linked straight from IMD / NCMRWF (both serve these
+           images publicly). The IMD satellite URL is stable and kept current by IMD;
+           the NCMRWF chart URL is dated, so js/weather.js fills in the newest
+           available run (today, else walks back a few days). -->
+      <div class="weather-maps-wrap fade-in">
+        <div class="row g-4">
+          <div class="col-lg-6">
+            <figure class="weather-map-card">
+              <h5 class="weather-embed-title">IMD Satellite Cloud Picture (Infrared)</h5>
+              <a href="https://mausam.imd.gov.in/Satellite/3Dasiasec_ir1.jpg" target="_blank" rel="noopener" data-wx-imd-link>
+                <img src="https://mausam.imd.gov.in/Satellite/3Dasiasec_ir1.jpg" data-wx-imd
+                     alt="Latest INSAT infrared satellite cloud image over India and the Bay of Bengal from IMD" loading="lazy">
+              </a>
+              <figcaption class="weather-embed-credit">
+                Source: <a href="https://mausam.imd.gov.in/" target="_blank" rel="noopener">India Meteorological Department (IMD)</a> &middot; click to enlarge
+              </figcaption>
+            </figure>
+          </div>
+          <div class="col-lg-6">
+            <figure class="weather-map-card">
+              <h5 class="weather-embed-title">NCMRWF Daily Rainfall Forecast &mdash; All India</h5>
+              <a href="https://nwp.ncmrwf.gov.in/" target="_blank" rel="noopener" data-wx-ncmrwf-link>
+                <img alt="NCMRWF NCUM-G all-India daily mean rainfall forecast chart" loading="lazy" data-wx-ncmrwf>
+              </a>
+              <figcaption class="weather-embed-credit">
+                Source: <a href="https://nwp.ncmrwf.gov.in/" target="_blank" rel="noopener">NCMRWF, MoES</a>
+                <span data-wx-ncmrwf-date></span> &middot; click to enlarge
+              </figcaption>
+            </figure>
+          </div>
         </div>
-        <p class="weather-embed-credit">Live map &copy; <a href="https://www.windy.com" target="_blank" rel="noopener">Windy.com</a></p>
       </div>
 
       <div class="weather-sources fade-in">
@@ -527,8 +548,8 @@
         </div>
         <p class="weather-sources-note">
           Forecast cards above use open data from <a href="https://open-meteo.com" target="_blank" rel="noopener">Open-Meteo</a>.
-          IMD, Tropical Tidbits, and NCMRWF don't offer a free embeddable feed, so they're linked here as
-          official references rather than scraped &mdash; useful for cross-checking during monsoon/cyclone season.
+          The satellite and rainfall charts are shown directly from IMD and NCMRWF; follow the links for
+          the full product suites &mdash; useful for cross-checking during monsoon/cyclone season.
         </p>
       </div>
     </div>

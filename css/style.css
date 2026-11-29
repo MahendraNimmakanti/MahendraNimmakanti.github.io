@@ -1261,6 +1261,27 @@ a:hover {
   margin: 0 auto 3rem;
 }
 
+/* IMD / NCMRWF chart cards (replaced the Windy iframe) */
+.weather-maps-wrap {
+  max-width: 1100px;
+  margin: 0 auto 3rem;
+}
+
+.weather-map-card {
+  margin: 0;
+  height: 100%;
+}
+
+.weather-map-card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  box-shadow: var(--shadow-sm);
+  background: #f1f2f6;
+  min-height: 200px;
+}
+
 .weather-embed-title {
   text-align: center;
   margin-bottom: 1rem;
