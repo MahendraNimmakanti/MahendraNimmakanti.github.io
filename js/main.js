@@ -130,3 +130,22 @@
     });
   }
 })();
+
+/* ---------- Hero background video ----------
+   Load the 6 MB NASA cloud loop only where it is cheap and welcome:
+   screens >= 768px, no "reduce motion" preference, no data-saver.
+   Everyone else keeps the still poster frame. */
+(function () {
+  const v = document.querySelector('.hero-video');
+  if (!v) return;
+  const reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const saveData = navigator.connection && navigator.connection.saveData;
+  if (reduce || saveData || window.innerWidth < 768) return;
+  v.src = v.dataset.src;
+  v.play().catch(() => {});            // autoplay blocked -> poster stays
+  // Pause when the hero scrolls out of view (saves CPU/battery).
+  if ('IntersectionObserver' in window) {
+    new IntersectionObserver(([e]) => { e.isIntersecting ? v.play().catch(() => {}) : v.pause(); })
+      .observe(v);
+  }
+})();
