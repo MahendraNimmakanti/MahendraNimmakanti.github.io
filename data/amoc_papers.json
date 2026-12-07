@@ -1,5 +1,12 @@
 {
  "papers": {
+  "https://openalex.org/W7241599867": {
+   "doi": "https://doi.org/10.1029/2026jd047978",
+   "title": "Enhanced Resistance of Atlantic Meridional Overturning Circulation to Freshwater Forcing in a Warmer Climate",
+   "date": "2026-11-29",
+   "license": null,
+   "figure_allowed": false
+  },
   "https://openalex.org/W7161685630": {
    "doi": "https://doi.org/10.1029/2026gl124004",
    "title": "Data‐Driven Insights Into the Deterministic and Stochastic Dynamics of Atlantic Meridional Overturning Circulation Transitions",
@@ -138,5 +145,5 @@
    }
   }
  },
- "updated": "2026-11-30"
+ "updated": "2026-12-07"
 }
