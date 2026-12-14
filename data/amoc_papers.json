@@ -1,5 +1,19 @@
 {
  "papers": {
+  "https://openalex.org/W7249927474": {
+   "doi": "https://doi.org/10.1038/s41586-026-11361-2",
+   "title": "AMOC weakening unlikely to cool large parts of Europe in a warming climate",
+   "date": "2026-12-09",
+   "license": "cc-by",
+   "figure_allowed": true
+  },
+  "https://openalex.org/W4414326859": {
+   "doi": "https://doi.org/10.1029/2026jc024470",
+   "title": "A Lagrangian View of Water Contribution and Property Transformation in the Upper Limb of the AMOC Based on GLORYS12v1",
+   "date": "2026-12-01",
+   "license": "cc-by",
+   "figure_allowed": true
+  },
   "https://openalex.org/W7241599867": {
    "doi": "https://doi.org/10.1029/2026jd047978",
    "title": "Enhanced Resistance of Atlantic Meridional Overturning Circulation to Freshwater Forcing in a Warmer Climate",
@@ -145,5 +159,5 @@
    }
   }
  },
- "updated": "2026-12-07"
+ "updated": "2026-12-14"
 }
