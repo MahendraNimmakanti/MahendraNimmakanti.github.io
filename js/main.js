@@ -132,7 +132,7 @@
 })();
 
 /* ---------- Hero background video ----------
-   Load the 6 MB NASA cloud loop only where it is cheap and welcome:
+   Load the 12 MB NASA cloud loop (1080p) only where it is cheap and welcome:
    screens >= 768px, no "reduce motion" preference, no data-saver.
    Everyone else keeps the still poster frame. */
 (function () {
