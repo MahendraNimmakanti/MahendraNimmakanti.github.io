@@ -279,3 +279,16 @@
 /* Global conveyor-belt picture */
 .amoc-global { max-width: 900px; margin: 1.5rem auto 0.5rem; text-align: center; }
 .amoc-global img { width: 100%; height: auto; border-radius: 8px; box-shadow: var(--shadow-md); }
+
+/* "These are not my papers" notice under Latest AMOC Research (added 2026-12-20) */
+.amoc-community-note {
+  max-width: 820px;
+  margin: 0 auto 1.5rem;
+  padding: 0.8rem 1.1rem;
+  background: #fff8e6;
+  border-left: 4px solid var(--accent, #D4A843);
+  border-radius: 6px;
+  font-size: 0.95rem;
+  line-height: 1.55;
+}
+.amoc-community-note i { color: var(--accent, #D4A843); margin-right: 0.3rem; }
