@@ -1,5 +1,26 @@
 {
  "papers": {
+  "https://openalex.org/W7169635856": {
+   "doi": "https://doi.org/10.1029/2026gl125359",
+   "title": "Stronger Southern Ocean Cooling and Weaker North Atlantic Wind Stress Required for a Shallow Glacial AMOC in Coupled Climate Models",
+   "date": "2026-12-19",
+   "license": "cc-by",
+   "figure_allowed": true
+  },
+  "https://openalex.org/W7252612777": {
+   "doi": "https://doi.org/10.1177/29768659261516550",
+   "title": "Atmospheric feedbacks and transient behaviour critical to AMOC stability analysis",
+   "date": "2026-12-16",
+   "license": "cc-by-nc",
+   "figure_allowed": true
+  },
+  "https://openalex.org/W7252629266": {
+   "doi": "https://doi.org/10.1038/s41586-026-11446-y",
+   "title": "Projected AMOC weakening linked to numerical rather than physical mixing",
+   "date": "2026-12-16",
+   "license": "cc-by",
+   "figure_allowed": true
+  },
   "https://openalex.org/W7249927474": {
    "doi": "https://doi.org/10.1038/s41586-026-11361-2",
    "title": "AMOC weakening unlikely to cool large parts of Europe in a warming climate",
@@ -159,5 +180,5 @@
    }
   }
  },
- "updated": "2026-12-14"
+ "updated": "2026-12-21"
 }
