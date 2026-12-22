@@ -810,6 +810,34 @@ a:hover {
 }
 
 /* ============================================
+   Media Coverage Section (reuses .award-item rows)
+   ============================================ */
+.media-intro {
+  max-width: 750px;
+  margin: 0 auto 1.2rem;
+  text-align: center;
+}
+
+.media-date {
+  min-width: 100px;
+}
+
+.media-link {
+  color: inherit;
+  text-decoration: none;
+}
+
+.media-link:hover {
+  color: var(--secondary);
+  text-decoration: underline;
+}
+
+.media-link i {
+  color: var(--accent);
+  font-size: 0.75em;
+}
+
+/* ============================================
    Conferences Section
    ============================================ */
 .conference-card {
